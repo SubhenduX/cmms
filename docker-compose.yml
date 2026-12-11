@@ -155,7 +155,6 @@ services:
       SENTRY_DSN: ${SENTRY_DSN:-}
       SENTRY_ENVIRONMENT: ${SENTRY_ENVIRONMENT:-}
       SENTRY_RELEASE: ${SENTRY_RELEASE:-}
-      CLARITY_ID: ${CLARITY_ID:-}
     expose:
       - "3000"
 
